@@ -5,6 +5,7 @@ import Todos from './Todos.tsx'
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import App from './App.tsx'
 import Todo from './Todo.tsx'
+import DragAndDrop from './DnD.tsx'
 
 const router = createBrowserRouter([
   {
@@ -19,6 +20,10 @@ const router = createBrowserRouter([
     path: '/todos/:todoId',
     element: <Todo />
   },
+  {
+    path: '/drag',
+    element: <DragAndDrop />,
+  }
 ])
 
 createRoot(document.getElementById('root')!).render(
